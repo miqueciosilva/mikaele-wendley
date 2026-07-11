@@ -1,0 +1,30 @@
+mikaele-wendley
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Mikaele e Wendley</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      background-color: #f2f2f2;
+    }
+    .mensagem {
+      max-width: 600px;
+      margin: 50px auto;
+      padding: 20px;
+      background-color: #fff;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+  </style>
+</head>
+<body>
+  <div class="mensagem">
+    <h2>Queridos convidados,</h2>
+    <p>Nosso coração transborda de alegria por saber que vocês farão parte desse momento tão único das nossas vidas! Cada presença, cada carinho e cada gesto fazem toda a diferença para nós — seja com a sua companhia, seja com o presente que escolherem com tanto zelo.</p>
+    <p>Obrigado por estarem ao nosso lado nessa nova etapa, por compartilharem da nossa felicidade e por fazerem desse sonho algo ainda mais especial. Levaremos cada um de vocês no coração, hoje e sempre!</p>
+    <p>Com todo o nosso amor,<br>Mikaele e Wendley 🤍</p>
+  </div>
+</body>
+</html>
